@@ -1,9 +1,9 @@
-import { useRef } from 'react';
+import { useRef, type ReactNode } from 'react';
 import { motion, useInView } from 'motion/react';
 
-const lines = [
+const lines: { text: ReactNode; opacity: number }[] = [
     { text: 'Performance is engineered.', opacity: 0.35 },
-    { text: 'Precision at 9,000 RPM.', opacity: 0.5 },
+    { text: <><span className="text-accent-gold">Precision</span> at 9,000 RPM.</>, opacity: 0.5 },
     { text: 'There is no substitute.', opacity: 1 },
 ];
 

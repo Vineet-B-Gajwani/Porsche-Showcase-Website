@@ -180,6 +180,11 @@ h6 {
   background-clip: text;
 }
 
+.text-accent-gold {
+  color: var(--porsche-gold);
+  opacity: 0.7;
+}
+
 .section-padding {
   padding-top: var(--section-padding);
   padding-bottom: var(--section-padding);

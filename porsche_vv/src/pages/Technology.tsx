@@ -99,7 +99,7 @@ export function Technology() {
                     <motion.p className="text-[10px] tracking-[0.4em] text-[var(--porsche-red)] uppercase mb-4"
                         style={{ fontFamily: 'var(--font-display)' }}
                         initial={{ opacity: 0 }} animate={isHeroInView ? { opacity: 1 } : {}}
-                        transition={{ delay: 0.5 }}>Engineering Excellence</motion.p>
+                        transition={{ delay: 0.5 }}>Engineering <span className="text-accent-gold">Excellence</span></motion.p>
                     <AnimatedText text="INTELLIGENCE, ENGINEERED" as="h1"
                         className="text-[clamp(2.2rem,6vw,5rem)] font-black tracking-[-0.02em]" delay={0.6} />
                     <motion.p className="text-[14px] text-[var(--porsche-white)]/55 mt-5 max-w-lg leading-[1.8]"

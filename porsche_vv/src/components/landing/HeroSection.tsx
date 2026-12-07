@@ -15,7 +15,7 @@ export function HeroSection() {
         <section className="relative w-full h-screen overflow-hidden">
             <video ref={videoRef} className="video-bg" autoPlay muted loop playsInline preload="auto"
                 poster="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1920' height='1080'%3E%3Crect fill='%230a0a0a' width='1920' height='1080'/%3E%3C/svg%3E">
-                <source src="https://cdn.coverr.co/videos/coverr-car-driving-at-night-through-city-1573/1080p.mp4" type="video/mp4" />
+                <source src="/assets/hero-video.mp4" type="video/mp4" />
             </video>
             <div className="video-overlay" />
 
@@ -41,7 +41,7 @@ export function HeroSection() {
                     initial={{ opacity: 0 }} animate={{ opacity: 1 }}
                     transition={{ duration: 0.6, delay: 1.5 }}
                 >
-                    Engineered for the Soul
+                    Engineered for the <span className="text-accent-gold">Soul</span>
                 </motion.p>
 
                 <motion.div className="mt-10"

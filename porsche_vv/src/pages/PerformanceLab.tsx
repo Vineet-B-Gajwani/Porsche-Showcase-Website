@@ -95,7 +95,7 @@ export function PerformanceLab() {
                         style={{ fontFamily: 'var(--font-body)' }}
                         initial={{ opacity: 0, y: 12 }} animate={isHeroInView ? { opacity: 1, y: 0 } : {}}
                         transition={{ delay: 1 }}>
-                        Every number tells a story of engineering obsession. Every measurement, validated on track.
+                        Every number tells a story of engineering <span className="text-accent-gold">obsession</span>. Every measurement, validated on track.
                     </motion.p>
                 </div>
             </section>
